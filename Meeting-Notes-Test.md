@@ -5,3 +5,5 @@
 * first steps for obj-import
 * next step: Interface design with gui team
 ### Render
+* Refactored plane
+* Integrated Sphere Visualization in refactored version
