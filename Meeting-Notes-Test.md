@@ -1,1 +1,7 @@
-.
+## Sprint 1 Weekly 03/11/2025
+### Control
+### Scene
+* Combination of prototypes
+* first steps for obj-import
+* next step: Interface design with gui team
+### Render
