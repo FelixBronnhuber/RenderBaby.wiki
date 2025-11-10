@@ -12,8 +12,8 @@
 ### Control
 * 
 ### Scene
-* Finished: First [working version of scene](https://github.com/users/FelixBronnhuber/projects/2/views/1?pane=issue&itemId=136615608&issue=FelixBronnhuber%7CRenderBaby%7C58), offering 
-* started
+* Finished: First [working version of scene](https://github.com/users/FelixBronnhuber/projects/2/views/1?pane=issue&itemId=136615608&issue=FelixBronnhuber%7CRenderBaby%7C58), offering a first version of the interface
+* started working on [Adaption to the render engine interface](https://github.com/FelixBronnhuber/RenderBaby/issues/56)
 ### Render
 *
 
