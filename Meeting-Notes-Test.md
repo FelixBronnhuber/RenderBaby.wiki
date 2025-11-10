@@ -7,3 +7,11 @@
 ### Render
 * Refactored plane
 * Integrated Sphere Visualization in refactored version
+
+## Sprint 1 Weekly 10/11/2025
+### Control
+*
+### Scene
+* 
+### Render
+*
