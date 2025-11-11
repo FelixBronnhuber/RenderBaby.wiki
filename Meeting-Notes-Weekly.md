@@ -5,7 +5,9 @@
 
 ### Control Plane
 
-- Paul Tutorial: Start a Window with `egui` research
+- Paul 
+  - Tutorial: Start a Window with `egui` research
+  - Prototype: pixelbuffer to display vec<u8> images
 - Tom
   - Add `egui` as dependency
   - Created window (proof of concept hacked)
