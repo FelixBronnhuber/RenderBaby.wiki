@@ -39,6 +39,11 @@
 
 ## Sprint 1 Weekly 03/11/2025
 ### Control
+* Proof of concept for different UI elements
+    * scene graph
+    * dark mode
+    * setting sliders & input fields, ...
+* First MVC concepts
 ### Scene
 * Combination of prototypes
 * first steps for obj-import
@@ -51,7 +56,11 @@
 
 ## Sprint 1 Weekly 10/11/2025
 ### Control
-* 
+* Finalized new MVC structure
+    * most importantly: ViewListener is different based on Event enums
+    * works only with eframe for now
+* Started coordination with Data-Plane
+    * concepts for an interface that the Model part can use
 ### Scene
 * Finished: First [working version of scene](https://github.com/users/FelixBronnhuber/projects/2/views/1?pane=issue&itemId=136615608&issue=FelixBronnhuber%7CRenderBaby%7C58), offering a first version of the interface
 * started working on [Adaption to the render engine interface](https://github.com/FelixBronnhuber/RenderBaby/issues/56)
