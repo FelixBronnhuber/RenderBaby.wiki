@@ -3,7 +3,7 @@
 > [!Note]
 > New Meeting on Mondays ~15:00 since Jannis can not attend on Thursdays
 
-## Control Plane
+### Control Plane
 
 - Paul Tutorial: Start a Window with `egui` research
 - Tom
