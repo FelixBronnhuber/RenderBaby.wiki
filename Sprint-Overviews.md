@@ -36,7 +36,8 @@
     - Challenges
     - Used gained experience to discuss prototypes
 
-==Smooth Transition form Sprint 0 to Sprint 1==
+> [!NOTE]
+> Smooth Transition form Sprint 0 to Sprint 1
 
 **TO-DO:**
 - [x] Add Prof. Lunde to GitHub
