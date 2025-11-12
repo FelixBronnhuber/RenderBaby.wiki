@@ -2,7 +2,7 @@
 
 ## Review 1 28.10.25
 ### Results
-* Seperate prototypes for all planes
+* Separate prototypes for all planes
 * Github CI
 * Github Projects for management
 * engine...
@@ -12,4 +12,7 @@
 
 ## Review 2 12.11.2025
 ### Results
+* (Rough), working implementation of layered architecture: control (GUI), scene (data) and engine (render) plane
+* GUI with MVC pattern calls scene, scene calls render engine and passes image to GUI
+* Still very basic version p. e. width, height, fov is hard coded in scene, needs to be flexible parameter 
 ### Requests
