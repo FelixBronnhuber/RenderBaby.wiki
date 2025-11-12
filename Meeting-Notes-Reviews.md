@@ -14,7 +14,10 @@
 ### Results
 * (Rough), working implementation of layered architecture: control (GUI), scene (data) and engine (render) plane
 * GUI with MVC pattern calls scene, scene calls render engine and passes image to GUI
-* Still very basic version p. e. width, height, fov is hard coded in scene, needs to be flexible parameter 
+* Still very basic version p. e. 
+*> width, height, fov is hard coded in scene, needs to be flexible parameter
+*> probably too much set to public
+* Started this wiki
 ### Customer Requests
 
 ## Review X 00.00.00
