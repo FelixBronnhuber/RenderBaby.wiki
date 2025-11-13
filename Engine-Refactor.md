@@ -6,7 +6,7 @@ config:
   layout: dagre
 ---
 flowchart TD
- subgraph CRATE_GUI["📦 gui (crate)\n(Egui integration)"]
+ subgraph CRATE_GUI["📦 gui (crate)<br>(Egui integration)"]
         GUI_APP["EguiApp<br>(ui panels, inputs, rendering)"]
   end
  subgraph CRATE_DATA["📦 data<br>(Data structs)"]
