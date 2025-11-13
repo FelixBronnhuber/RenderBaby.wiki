@@ -3,10 +3,10 @@ Documentation of problems that have been identified in Sprint Retrospectives and
 
 ## Sprint 1
 * Dependencies between teams slow down the development
-** Scrum master pays attention to tasks in progress and task dependencies
-** Prioritize tasks that other teams might depend on
-** Communicate with other teams: Give estimates and updates on results and delays
+  * Scrum master pays attention to tasks in progress and task dependencies
+  * Prioritize tasks that other teams might depend on
+  * Communicate with other teams: Give estimates and updates on results and delays
 
 * Too many developers try to push their code on the last evening of the sprint
-** introduce a code freeze 24h before sprint review
-** use rest for documentation ...
+  * introduce a code freeze 24h before sprint review
+  * use rest for documentation ...
