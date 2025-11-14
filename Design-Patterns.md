@@ -14,3 +14,14 @@ For writing **idiomatic Rust code** visit:
 ## Crate `engine-config`
 
 - Builder Pattern with `RenderConfig` and `RenderConfigBuilder`
+
+```rust
+let camera = Camera::new(800, 600, 1.0).unwrap();
+let sphere = Sphere::new([1.0, 2.0, 3.0], 2.0, [0.5, 0.5, 0.5]).unwrap();
+let builder = RenderConfigBuilder::new()
+  .camera(camera)
+  .unwrap()
+  .spheres(vec![sphere])
+  .unwrap();
+let config = builder.build().unwrap();
+```
