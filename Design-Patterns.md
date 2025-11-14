@@ -8,4 +8,5 @@ For writing idiomatic Rust code visit:
 
 # Usage in this project
 
-> [!TODO] Link crate specific usage of design patterns here
+> [!NOTE]
+> **TODO:** Link crate specific usage of design patterns here
