@@ -38,9 +38,9 @@ Before:
 #[repr(C)]
 #[derive(Clone, Copy, Pod, Zeroable, Debug)]
 pub struct Sphere {
-    pub center: [f32; 3],
+    pub center: [f32; 3], // Repetitive definition
     pub radius: f32,
-    pub color: [f32; 3],
+    pub color: [f32; 3], // again
     pub _pad: [u8; 4],
 }
 ```
@@ -50,9 +50,10 @@ After:
 ```rust
 #[repr(C)]
 #[derive(Clone, Copy, Pod, Zeroable, Debug)]
-pub struct Vec3(pub [f32; 3]);
+pub struct Vec3(pub [f32; 3]); // Introduces no overhead
 
 impl Vec3 {
+    // Allows neat definition of constants
     pub const ZERO: Vec3 = Vec3([0.0, 0.0, 0.0]);
     pub const ONE: Vec3 = Vec3([1.0, 1.0, 1.0]);
 }
