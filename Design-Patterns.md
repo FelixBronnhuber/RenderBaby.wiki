@@ -10,3 +10,7 @@ For writing **idiomatic Rust code** visit:
 
 > [!NOTE]
 > **TODO:** Link crate specific usage of design patterns here
+
+## Crate `engine-config`
+
+- Builder Pattern with `EngineConfig` and `EngineConfigBuilder`
