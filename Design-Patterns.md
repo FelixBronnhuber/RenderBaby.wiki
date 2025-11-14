@@ -13,7 +13,9 @@ For writing **idiomatic Rust code** visit:
 
 ## Crate `engine-config`
 
-- Builder Pattern with `RenderConfig` and `RenderConfigBuilder`
+### Builder Pattern
+
+with `RenderConfig` and `RenderConfigBuilder`
 
 ```rust
 let camera = Camera::new(800, 600, 1.0).unwrap();
