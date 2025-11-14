@@ -13,7 +13,7 @@ For writing **idiomatic Rust code** visit:
 
 ## Crate `engine-config`
 
-### Builder Pattern
+### Builder Pattern with Validation
 
 with `RenderConfig` and `RenderConfigBuilder`
 
