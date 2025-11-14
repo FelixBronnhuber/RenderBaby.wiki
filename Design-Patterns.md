@@ -1,10 +1,10 @@
 # Resources
 
-For an Overview of Design patterns in Rust please visit:
-[rust-unofficial/patterns](https://rust-unofficial.github.io/patterns/patterns/)
+For an Overview of **design patterns in Rust** please visit:
+- [rust-unofficial/patterns](https://rust-unofficial.github.io/patterns/patterns/)
 
-For writing idiomatic Rust code visit:
-[rust-unofficial/idiomatic](https://rust-unofficial.github.io/patterns/idioms/index.html)
+For writing **idiomatic Rust code** visit:
+- [rust-unofficial/idiomatic](https://rust-unofficial.github.io/patterns/idioms/index.html)
 
 # Usage in this project
 
