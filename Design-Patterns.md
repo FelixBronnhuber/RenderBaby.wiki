@@ -13,4 +13,4 @@ For writing **idiomatic Rust code** visit:
 
 ## Crate `engine-config`
 
-- Builder Pattern with `EngineConfig` and `EngineConfigBuilder`
+- Builder Pattern with `RenderConfig` and `RenderConfigBuilder`
