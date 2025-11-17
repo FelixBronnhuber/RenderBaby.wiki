@@ -72,52 +72,51 @@
 ---
 
 ## Sprint 2 Weekly 17/11/2025
+- sprint-01 branch closes on 18/11 15:00 or earlier if warranted
+    - waiting for:
+        - fov-slider
+        - (cplane usage of dplane)
 
-* sprint-01 branch closes on 18/11 15:00 or earlier if warranted
-    * waiting for:
-        * fov-slider
-        * (cplane usage of dplane)
+- Felix
+    - made first poster design
 
-* Felix:
-    * made first poster design
-
-* Rafael:
-    * removed team labels and added team tags
-        * tasks can be ordered by team now
+- Rafael
+    - removed team labels and added team tags
+        - tasks can be ordered by team now
 
 ### Control
-* Paul:
-    * auto sized image displaying
-    * added panels to leave space for future GUI elements
-        * log view toggle
+- Paul
+    - auto sized image displaying
+    - added panels to leave space for future GUI elements
+        - log view toggle
 
-* Tom:
-    * figma design
-    * (fov slider, shortly after meeting)
+- Tom
+    - figma design
+    - (fov slider, shortly after meeting)
 
-* Rafael:
-    * added mutex pipeline between View and Controller
-    * adapted render button to MVC pattern  
+- Rafael
+    - added mutex pipeline between View and Controller
+    - adapted render button to MVC pattern  
 ### Scene
-* Michael:
-    * refactoring:
-        * structured crates
-        * till wednesday: structure + loading attributes from scene file
+- Michael
+    - refactoring
+        - structured crates
+        - till wednesday: structure + loading attributes from scene file
 
-* Jannis:
-    * obj parser
-        * basic functionalities available
-        * can read material
+- Jannis
+    - obj parser
+        - basic functionalities available
+        - can read material
 ### Render
-* Felix & Sven:
-    * refactoring:
-        * crate structure
-            * engine-main and engine-config crates as interface for DPlane
-        * builder pattern "RenderConfigBuilder"
-            * builds "RenderConfig"
-            * -> e.g. append spheres and camera
-        * design pattern page on wiki
-    
+- Felix & Sven
+    - refactoring
+        - crate structure
+            - engine-main and engine-config crates as interface for DPlane
+        - builder pattern "RenderConfigBuilder"
+            - builds "RenderConfig"
+            - -> e.g. append spheres and camera
+        - design pattern page on wiki
+
 ---
 
 ## Sprint X Weekly 00/00/2025
