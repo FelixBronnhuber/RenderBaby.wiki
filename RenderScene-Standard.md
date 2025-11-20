@@ -1,7 +1,7 @@
 # Structure
 ## Format
 The file format is called `rscn` (Render Scene). It is a renamed .zip-archive that contains a file  `scene.json`.
-Optionally, the archive may also contain obj files.
+Optionally, the archive may also contain obj files, or directories that contain obj files .
 
 # Scene Model
 `scene.json` stores all information for the scene.
