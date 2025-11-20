@@ -54,7 +54,7 @@ Optionally, the archive may also contain obj files.
 | y| Number||
 |z| Number||
 
-## Example file
+## Example json file
 ```code
 {
     "scene_name": "example",
@@ -156,8 +156,3 @@ Optionally, the archive may also contain obj files.
     ]
 }
 ```
-***
-
-***
-
-***
