@@ -35,10 +35,11 @@ Optionally, the archive may also contain obj files, or directories that contain 
 ## camera
 | Attribute | Type | Comment |
 | ------------- |-------------| -------------|
-|fov| Number| Range?|
 |position| Vec3d  |  |
-|paneDistance|Number||
-|paneWidth| Number| calculate paneHeigt from Resolution|
+| look_at | Vec3d ||
+| up | Vec3d ||
+|pane_distance|Number||
+|pane_width| Number| calculate paneHeigt from Resolution|
 |resolution| [Number, Number]| pixel widht, height |
 ## Color
 | Attribute | Type | Comment |
