@@ -100,7 +100,7 @@
 ### Scene
 - Michael
     -  [refactoring: Refactor into new, independent crates](https://github.com/FelixBronnhuber/RenderBaby/issues/101)
-        - till wednesday:[Prepare scene model for scene file import](https://github.com/FelixBronnhuber/RenderBaby/issues/85)
+    - till wednesday:[Prepare scene model for scene file import](https://github.com/FelixBronnhuber/RenderBaby/issues/85)
 - Jannis
     - obj parser
         - basic functionalities available
