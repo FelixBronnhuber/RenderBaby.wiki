@@ -4,7 +4,7 @@ The file format is called `rscn` (Render Scene). It is a renamed .zip-archivetha
 Optionally, the archive may also contain obj files.
 
 # Scene Model
-`scene.json` stores all information for the scene
+`scene.json` stores all information for the scene.
 ## Scene
 | Attribute | Type | Comment |
 | ------------- |-------------| -------------|
