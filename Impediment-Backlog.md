@@ -17,4 +17,6 @@ Documentation of problems that have been identified in Sprint Retrospectives and
 
 * Github CI contingent depleeted before end of month
   * use [local ci based on makefile](https://github.com/FelixBronnhuber/RenderBaby/blob/master/Makefile): Not only errors, but also linting, format
+  * [automated git hooks](https://github.com/FelixBronnhuber/RenderBaby/tree/sprint-02/ci) perform ci and automated formatting
   * reviewers should check the branch out locally
+
