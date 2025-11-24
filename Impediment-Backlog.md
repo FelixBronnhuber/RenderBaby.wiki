@@ -10,4 +10,8 @@ Documentation of problems that have been identified in Sprint Retrospectives and
 
 * Too many developers try to push their code on the last evening of the sprint
   * introduce a code freeze 24h before sprint review
-  * use rest for documentation ...
+  * use leftover time for documentation, planning ...
+
+* Github CI contingent depleeted before end of month
+  * use [local ci based on makefile](https://github.com/FelixBronnhuber/RenderBaby/blob/master/Makefile): Not only errors, but also linting, format
+  * reviewers should check the branch out locally
