@@ -1,54 +1,67 @@
 # Structure
+
 ## Format
-The file format is called `rscn` (Render Scene). It is a renamed .zip-archive that contains a file  `scene.json`.
+
+The file format is called `rscn` (Render Scene). It is a renamed .zip-archive that contains a file `scene.json`.
 Optionally, the archive may also contain obj files, or directories that contain obj files .
 
 # Scene Model
+
 `scene.json` stores all information for the scene.
+
 ## Scene
+
 | Attribute | Type | Comment |
 | ------------- |-------------| -------------|
 | scene_name | String| Maybe limit to 256 chars? |
-| objects| [render_object]|  |
+| objects| [render_object]| |
 |lights|[light]||
 |camera | camera ||
 | background_color | color | |
 
 ## render_object
+
 | Attribute | Type | Comment |
 | ------------- |-------------| -------------|
 | name | String| |
-| path| String|  |
+| path| String| |
 |scale|Vec3d| y,z, optional|
 |translation| Vec3d||
 | rotation| Vec3d| Euler Angles |
 
 ## light
+
 | Attribute | Type | Comment |
 | ------------- |-------------| -------------|
 | position| Vec3d||
-| luminosity| Number |  = Watt |
+| luminosity| Number | = Watt |
 |name|String||
 |color|color||
 | type|String| (ambient, point, directional) |
 |rotation | Vec3d | optional: for directional type|
+
 ## camera
+
 | Attribute | Type | Comment |
 | ------------- |-------------| -------------|
-|position| Vec3d  |  |
+|position| Vec3d | |
 | look_at | Vec3d ||
 | up | Vec3d ||
 |pane_distance|Number||
 |pane_width| Number| calculate paneHeigt from Resolution|
 |resolution| [Number, Number]| pixel widht, height |
+
 ## Color
+
 | Attribute | Type | Comment |
 | ------------- |-------------| -------------|
 |r| Number|[0.0-1.0]|
-|g| Number|[0.0-1.0]  |
+|g| Number|[0.0-1.0] |
 |b| Number|[0.0-1.0]|
 |a| Number|[0.0-1.0] (optional?)|
+
 ## Vec3d
+
 | Attribute | Type | Comment |
 | ------------- |-------------| -------------|
 | x| Number||
@@ -56,7 +69,8 @@ Optionally, the archive may also contain obj files, or directories that contain 
 |z| Number||
 
 ## Example json file
-```code
+
+```json
 {
     "scene_name": "example",
     "objects": [

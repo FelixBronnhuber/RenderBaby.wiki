@@ -1,9 +1,11 @@
 # Resources
 
 For an Overview of **design patterns in Rust** please visit:
+
 - [rust-unofficial/patterns](https://rust-unofficial.github.io/patterns/patterns/)
 
 For writing **idiomatic Rust code** visit:
+
 - [rust-unofficial/idiomatic](https://rust-unofficial.github.io/patterns/idioms/index.html)
 
 # Usage in this project
@@ -21,10 +23,8 @@ with `RenderConfig` and `RenderConfigBuilder`
 let camera = Camera::new(800, 600, 1.0).unwrap();
 let sphere = Sphere::new([1.0, 2.0, 3.0], 2.0, [0.5, 0.5, 0.5]).unwrap();
 let builder = RenderConfigBuilder::new()
-  .camera(camera)
-  .unwrap()
-  .spheres(vec![sphere])
-  .unwrap();
+  .camera(camera) // Returns RenderConfigBuilder
+  .spheres(vec![sphere]);
 let config = builder.build().unwrap();
 ```
 
