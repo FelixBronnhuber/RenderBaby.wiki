@@ -7,6 +7,7 @@ Documentation of problems that have been identified in Sprint Retrospectives and
   * Prioritize tasks that other teams might depend on
   * Communicate with other teams: Give estimates and updates on results and delays
   * Offer interfaces early and implement hidden changes
+  * when changes occur to interface: adjust other planes (shared code ownership)
 
 * Too many developers try to push their code on the last evening of the sprint
   * introduce a code freeze 24h before sprint review
