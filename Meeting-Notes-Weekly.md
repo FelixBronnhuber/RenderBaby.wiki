@@ -5,6 +5,9 @@
 * 
 ### Render
 *
+### Other
+* Ci make...
+* Ci git hooks
 
 ---
 
