@@ -1,6 +1,11 @@
 # Impediments
 Documentation of problems that have been identified in Sprint Retrospectives and suggestions for respective solutions
 
+## Sprint 2
+* Github CI contingent depleeted before end of month
+  * use [local ci based on makefile](https://github.com/FelixBronnhuber/RenderBaby/blob/master/Makefile): Not only errors, but also linting, format
+  * [automated git hooks](https://github.com/FelixBronnhuber/RenderBaby/tree/sprint-02/ci) perform ci and automated formatting
+  * reviewers should check the branch out locally
 ## Sprint 1
 * Dependencies between teams slow down the development
   * Scrum master pays attention to tasks in progress and task dependencies
@@ -15,8 +20,5 @@ Documentation of problems that have been identified in Sprint Retrospectives and
 
 * Developers do not work full time on the project. Small delays can mean that features are ready multiple days later
 
-* Github CI contingent depleeted before end of month
-  * use [local ci based on makefile](https://github.com/FelixBronnhuber/RenderBaby/blob/master/Makefile): Not only errors, but also linting, format
-  * [automated git hooks](https://github.com/FelixBronnhuber/RenderBaby/tree/sprint-02/ci) perform ci and automated formatting
-  * reviewers should check the branch out locally
+
 
