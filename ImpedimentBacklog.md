@@ -4,10 +4,23 @@ Documentation of problems that have been identified in Sprint Retrospectives and
 
 ## Sprint 2
 
-- Github CI contingent depleeted before end of month
+- Github CI contingent depleted before end of month
   - use [local ci based on makefile](https://github.com/FelixBronnhuber/RenderBaby/blob/master/Makefile): Not only errors, but also linting, format
   - [automated git hooks](https://github.com/FelixBronnhuber/RenderBaby/tree/sprint-02/ci) perform ci and automated formatting
   - reviewers should check the branch out locally
+
+- combining code leads to long merge resolves
+
+- **same as sprint 1:**
+  - dependency between teams -> communication not there or too slow
+
+- sprint planning meeting notes not communicated clear enough with assignees
+
+- eplane has too few devs
+  - too much workload from feature goals
+
+- cplane has too many devs
+  - too much overhead -> distributing tiny tasks amongst 3 people
 
 ## Sprint 1
 
