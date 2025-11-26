@@ -22,6 +22,9 @@ Documentation of problems that have been identified in Sprint Retrospectives and
 - cplane has too many devs
   - too much overhead -> distributing tiny tasks amongst 3 people
 
+- Scrum items weren't updates often enough
+  - no accurate depiction of current status for each team/user
+
 ## Sprint 1
 
 - Dependencies between teams slow down the development
