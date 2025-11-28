@@ -4,15 +4,15 @@
 (End of elaboration)
 ### Results
 - GUI
-* MVC pattern implemented
-* Buttons for import
-* static scene tree
+  - MVC pattern implemented
+  - Buttons for import
+  - static scene tree
 - Scene
-* Functionality for imports
-* Handling of meshes, pass meshes to render engine
+  - Functionality for imports
+  - Handling of meshes, pass meshes to render engine
 - Engine
-* Refactoring
-* Mesh geometries
+  - Refactoring
+  - Mesh geometries
 ### Customer Requests
 
 - UML?
