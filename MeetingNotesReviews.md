@@ -1,17 +1,21 @@
 # Sprint Review Notes
 
-## Review 1 28.10.25
-
+## Review 3 27.11.2025
+(End of elaboration)
 ### Results
-
-- Separate prototypes for all planes
-- Github CI
-- Github Projects for management
-- engine...
-
+- GUI
+* MVC pattern implemented
+* Buttons for import
+* static scene tree
+- Scene
+* Functionality for imports
+* Handling of meshes, pass meshes to render engine
+- Engine
+* Refactoring
+* Mesh geometries
 ### Customer Requests
 
-- Presentation instead of just talking points
+- UML?
 
 ## Review 2 12.11.2025
 
@@ -28,6 +32,19 @@
 
 - Render Features: Render a complex scene?
 - Milestone Presentation (26.11.25)
+
+## Review 1 28.10.25
+
+### Results
+
+- Separate prototypes for all planes
+- Github CI
+- Github Projects for management
+- engine...
+
+### Customer Requests
+
+- Presentation instead of just talking points
 
 ## Review X 00.00.00
 
