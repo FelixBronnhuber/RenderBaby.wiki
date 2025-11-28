@@ -3,7 +3,8 @@
 Documentation of problems that have been identified in Sprint Retrospectives and suggestions for respective solutions
 
 ## Sprint 2
-
+- Branches for PBIs (User stories) caused merge conflicts and delayed the availability of features to others
+  - Use feature branches and pull directly into sprint branch
 - Github CI contingent depleted before end of month
   - use [local ci based on makefile](https://github.com/FelixBronnhuber/RenderBaby/blob/master/Makefile): Not only errors, but also linting, format
   - [automated git hooks](https://github.com/FelixBronnhuber/RenderBaby/tree/sprint-02/ci) perform ci and automated formatting
