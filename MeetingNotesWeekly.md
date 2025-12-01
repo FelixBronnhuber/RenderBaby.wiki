@@ -1,4 +1,4 @@
-##Sprint 3 Weekly 1/12/2025
+## Sprint 3 Weekly 1/12/2025
 
 ### Control
 - Tom
@@ -18,8 +18,10 @@
 - Rafael
   - Command Stack implemented
 - Michael
-  - Refactor of Scene Plane
-  - Removed warnings
+  - [Removed warnings](https://github.com/FelixBronnhuber/RenderBaby/issues/185)
+  - [Refactor of Scene Plane](https://github.com/FelixBronnhuber/RenderBaby/issues/157)
+  - [Doc Comments for Scene Module](https://github.com/FelixBronnhuber/RenderBaby/issues/158)
+  - Started: [Logging in scene](https://github.com/FelixBronnhuber/RenderBaby/issues/159)
 
 ### Engine
 - Sven
