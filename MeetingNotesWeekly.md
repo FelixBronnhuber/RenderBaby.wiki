@@ -1,3 +1,38 @@
+##Sprint 3 Weekly 1/12/2025
+
+### Control
+- Tom
+
+  - Created .json Viewer GUI element
+
+- Rafael
+
+  - Isolated View out of the MVC
+  - Logging is now being put into LogViewer in GUI
+
+### Scene
+- Jannis
+  - First version of own .obj Parser is online
+- Paul
+  - Export .png function created
+- Rafael
+  - Command Stack implemented
+- Michael
+  - Refactor of Scene Plane
+  - Removed warnings
+
+### Engine
+- Sven
+  - Prototype for how to adjust camera position and angle
+
+### Other
+- Felix
+  - Overall Refactor
+  - Fix master branch so CI works again
+- Rafael
+  - Fixed CI so that deleted files aren't being checked for formatting
+  - Updated Git Hooks
+
 ## Sprint 2 Weekly 24/11/2025
 
 ### Control
