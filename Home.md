@@ -5,6 +5,7 @@ RenderBaby project.
 
 ## Project Overview
 
+- **[Contribute](Contribute)**: How to get started
 - **[User Stories](UserStories)**: Describes the desired functionality from an end-user perspective.
 - **[Design Mockups](DesignMockups)**: Visual drafts and sketches of the user interface.
 
