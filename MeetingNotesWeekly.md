@@ -31,6 +31,7 @@
 - Sven
   - Added diffuse shading
   - Added Ground Plane
+  - completed moveable camera
 
 ### Other
 
