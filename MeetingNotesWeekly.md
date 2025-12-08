@@ -2,17 +2,45 @@
 
 ### Control
 
--
--
+- Rafael
+  - CLI implemented
+  - Changes to Event Handling
+  - Added synchronous and threaded call for Event Handler
+
+- Tom 
+  - FileDialog for the implemented Image Export
 
 ### Scene
 
--
--
+- Felix
+  - CRUD style Scene
+
+- Michael
+  - Access Camera
+  - Geometrical Rotation, Translation, Transformation
+
+- Paul
+  - Implemented Image Export
+
+- Jannis
+  - .obj Parser implemented
+  - .mtl Parser implemented
+
 ### Render
 
-- 
-- 
+- Sven
+  - Added diffuse shading
+  - Added Ground Plane
+
+### Other
+
+- Felix
+  - added obj objects
+  - CargoDocs
+  - Fixed CI
+
+- Michael
+  - Wiki Contribution Page
 
 ______________________________________________________________________
 
