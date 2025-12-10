@@ -1,5 +1,28 @@
 # Sprint Review Notes
 
+## Review X 00.00.00
+
+### Results
+- Control
+  - FileDialog for IMG export
+  - CLI implemented
+  - Logging visible in Log Viewer
+
+- Scene
+  - IMG export implemented
+  - Command Stack implemented
+  - CRUD Scene Format
+  - .obj / .mtl Parser implemented
+
+- Engine
+  - Diffuse Lighting implemented
+  - Camera movement implemented
+  - Added ground plane
+
+### Customer Requests
+
+-
+
 ## Review 3 27.11.2025
 (End of elaboration)
 ### Results
