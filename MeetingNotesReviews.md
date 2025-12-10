@@ -1,6 +1,6 @@
 # Sprint Review Notes
 
-## Review X 00.00.00
+## Review X 10.12.2025
 
 ### Results
 - Control
