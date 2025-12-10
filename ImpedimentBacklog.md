@@ -2,6 +2,10 @@
 
 Documentation of problems that have been identified in Sprint Retrospectives and suggestions for respective solutions
 
+## Sprint 3
+- Missing Communication makes it hard to split the workload
+  - Daily messages on progress
+
 ## Sprint 2
 - Branches for PBIs (User stories) caused merge conflicts and delayed the availability of features to others
   - Use feature branches and pull directly into sprint branch
