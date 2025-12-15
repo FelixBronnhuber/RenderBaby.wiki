@@ -1,3 +1,30 @@
+## Sprint 4 Weekly 15/12/2025
+
+### Control
+
+- Rafael
+
+
+### Scene
+
+- Michael
+
+
+- Jannis
+
+
+### Render
+- Felix
+
+
+- Sven
+
+
+- Paul
+
+
+______________________________________________________________________
+
 ## Sprint 3 Weekly 08/12/2025
 
 ### Control
