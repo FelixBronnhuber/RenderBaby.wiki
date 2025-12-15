@@ -3,26 +3,36 @@
 ### Control
 
 - Rafael
-
+  - delete and archive remote branches (Script)
+  - Enhance GitHooks and CI filter
+  - CPLANE split in modes (CLI & GUI)
+  - GUI startscreen (import scene, default scene,...)
+  - GUI reconstruction (MVC --> MV)
+  - FrameBuffer (and FrameProvider)
 
 ### Scene
 
 - Michael
-
+  - Structs/Functions for CPLANE (FrameBuffer)
+  - Adjust Scene to scene-standard by committee (translations: FOV, ...)
 
 - Jannis
-
+  - Mesh data structure
+  - Work on Scene Import
 
 ### Render
 - Felix
-
+  - Preparation steps: JSON validation (libs, examples) 
 
 - Sven
-
+  - ProgressiveFrameProvider (provides frames for itarable rendering)
 
 - Paul
+  - Implementing Point-Light for Engine Plane
+  - Shadow generation function for light from Point-Light
 
-### Other
+- Tom (absent)
+  - Work on BVH (Bounding volume hierarchy)
 ______________________________________________________________________
 
 ## Sprint 3 Weekly 08/12/2025
