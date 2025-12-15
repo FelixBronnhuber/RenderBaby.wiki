@@ -3,7 +3,7 @@
 ### Control
 
 - Rafael
-  - delete and archive remote branches (Script)
+  - Delete and archive remote branches (Script)
   - Enhance GitHooks and CI filter
   - CPLANE split in modes (CLI & GUI)
   - GUI startscreen (import scene, default scene,...)
