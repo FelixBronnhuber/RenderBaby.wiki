@@ -2,31 +2,34 @@
 
 ### Control
 
-- Rafael
+- Rafael (absent)
   - 
 
 ### Scene
 
 - Michael
+  - JSONable struct interface
+  - Mesh geometries
   - 
 
 - Jannis
-  - 
+  - Scene Import finished
 
 ### Render
-- Felix
+- Felix (absent)
   -  
 
 - Sven
-  - 
+  - Renderer uses Material on spheres and triangles
+  - Metallic reflections
 
 - Paul
   - Improved shadow generation
   - Pointlight: light generation
   - Light color and intensity impacts
 
-- Tom (absent)
-  - 
+- Tom 
+  - BVH implementation finished (with Sven's feedback)
 ______________________________________________________________________
 
 ## Sprint 4 Weekly 15/12/2025
