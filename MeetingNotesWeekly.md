@@ -1,3 +1,34 @@
+## Sprint 4 Weekly 22/12/2025
+
+### Control
+
+- Rafael
+  - 
+
+### Scene
+
+- Michael
+  - 
+
+- Jannis
+  - 
+
+### Render
+- Felix
+  -  
+
+- Sven
+  - 
+
+- Paul
+  - Improved shadow generation
+  - Pointlight: light generation
+  - Light color and intensity impacts
+
+- Tom (absent)
+  - 
+______________________________________________________________________
+
 ## Sprint 4 Weekly 15/12/2025
 
 ### Control
