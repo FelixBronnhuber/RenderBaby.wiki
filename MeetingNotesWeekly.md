@@ -9,11 +9,12 @@
 
 - Michael
   - JSONable struct interface
-  - Mesh geometries
-  - 
+  - Mesh geometries (replaces trie geometries)
+  - Scene tests
 
 - Jannis
   - Scene Import finished
+  - Mesh geometries (replaces trie geometries)
 
 ### Render
 - Felix (absent)
