@@ -1,3 +1,31 @@
+## Sprint 4 (extended) Weekly 02/01/2026
+
+### Control
+
+- Rafael (absent)
+
+### Scene
+
+- Michael
+ - rendercontext updating and refactoring
+
+- Jannis
+ - JSON validation using Schema when importing
+ - finished Scene export
+
+### Engine
+
+- Felix (absent)
+
+- Sven
+
+- Paul
+ - object lights
+
+- Tom
+ - introduced to shader
+______________________________________________________________________
+
 ## Sprint 4 Weekly 22/12/2025
 
 ### Control
