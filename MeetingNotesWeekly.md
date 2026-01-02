@@ -7,11 +7,11 @@
 ### Scene
 
 - Michael
- - rendercontext updating and refactoring
+  - rendercontext updating and refactoring
 
 - Jannis
- - JSON validation using Schema when importing
- - finished Scene export
+  - JSON validation using Schema when importing
+  - finished Scene export
 
 ### Engine
 
@@ -20,10 +20,10 @@
 - Sven
 
 - Paul
- - object lights
+  - object lights
 
 - Tom
- - introduced to shader
+  - introduced to shader
 ______________________________________________________________________
 
 ## Sprint 4 Weekly 22/12/2025
