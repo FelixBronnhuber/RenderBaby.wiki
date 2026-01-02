@@ -20,7 +20,7 @@
 - Sven
 
 - Paul
-  - Object lights
+  - Point lights
 
 - Tom
   - Introduced to shader
