@@ -1,8 +1,8 @@
-## Sprint 4 (extended) Weekly 02/01/2026
+## Sprint 4 (extended) Weekly 02/01/2026 and 05/01/2026
 
 ### Control
 
-- Rafael (absent)
+- Rafael
 
 ### Scene
 
@@ -15,7 +15,11 @@
 
 ### Engine
 
-- Felix (absent)
+- Felix
+  - texture mapping
+  - added fixtures
+  - updated material
+  - increased performance
 
 - Sven
 
