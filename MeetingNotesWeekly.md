@@ -14,6 +14,7 @@
 - Jannis
   - rscn import
   - added functions for save as and save button
+  - scene import bugfixes
 
 ### Engine
 
