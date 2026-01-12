@@ -1,3 +1,34 @@
+## Weekly 12/01/2026
+
+### Control
+
+- Rafael
+  - iterative render
+  - save as and save button
+
+### Scene
+
+- Michael
+  - rotation and translation bug fix
+
+- Jannis
+  - rscn import
+  - added functions for save as and save button
+
+### Engine
+
+- Sven
+  - iterative render
+  - refactoring
+
+- Paul
+  - benchmarking planning
+
+- Tom (absent)
+  - added documentation structure
+
+______________________________________________________________________
+
 ## Sprint 4 (extended) Weekly 02/01/2026 and 05/01/2026
 
 ### Control
